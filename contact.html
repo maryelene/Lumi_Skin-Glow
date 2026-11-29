@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Customer Care | Lumi Skin Glow</title>
+  <meta name="description" content="Contact Lumi Skin Glow customer support for order tracking, GCash payment verification, shade recommendations, and studio pickup directions.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="contact">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Lumi <span>Skin Glow</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn">Bag (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Customer Care &amp; Beauty Studio</h1>
+        <p>Have a question about your GCash order or shade match? Send us a message below.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card-box">
+          <h3 style="margin-bottom:1rem;">Send an Inquiry</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="cnt-name">Full Name</label>
+              <input type="text" id="cnt-name" required>
+            </div>
+            <div class="form-group">
+              <label for="cnt-email">Email Address</label>
+              <input type="email" id="cnt-email" required>
+            </div>
+            <div class="form-group">
+              <label for="cnt-subject">Subject / Order ID</label>
+              <input type="text" id="cnt-subject" required placeholder="e.g., Order LSG-102938 GCash Verification">
+            </div>
+            <div class="form-group">
+              <label for="cnt-message">Message</label>
+              <textarea id="cnt-message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Message</button>
+          </form>
+        </div>
+
+        <div class="card-box">
+          <h3 style="margin-bottom:0.75rem;">Visit Our Beauty Pickup Hub</h3>
+          <p style="margin-bottom:1rem;color:var(--text-muted);">Open Monday–Saturday, 9:00 AM – 6:00 PM • Official GCash: <strong>0938-018-2028</strong></p>
+          <iframe
+            class="map-frame"
+            title="Lumi Skin Glow Location Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=125.7950%2C7.4400%2C125.8150%2C7.4560&amp;layer=mapnik&amp;marker=7.4478%2C125.8050">
+          </iframe>
+          <div style="margin-top:1.2rem;">
+            <strong>Connect With Us:</strong>
+            <div class="social-pills">
+              <a href="https://facebook.com" target="_blank" rel="noopener" style="background:var(--pink-soft);color:var(--pink-dark);">Facebook Page</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener" style="background:var(--pink-soft);color:var(--pink-dark);">Instagram @lumiskinglow</a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener" style="background:var(--pink-soft);color:var(--pink-dark);">TikTok Shop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom">© 2026 Lumi Skin Glow. All Rights Reserved.</div>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
