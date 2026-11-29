@@ -438,3 +438,31 @@
 .toast.show {
   display: block;
 }
+/* GCash & Store QR Code Box */
+.gcash-qr-wrap {
+  background: #ffffff;
+  color: var(--text-dark);
+  border-radius: 12px;
+  padding: 0.85rem;
+  margin: 0.75rem auto 0.5rem;
+  max-width: 210px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.gcash-qr-img {
+  width: 175px;
+  height: 175px;
+  object-fit: contain;
+  margin: 0 auto 0.45rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+}
+
+.qr-download-link {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #007dfe;
+  text-decoration: underline;
+}
