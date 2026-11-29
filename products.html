@@ -53,6 +53,7 @@
     </div>
   </section>
 
+  <!-- Slide-Over Shopping Bag -->
   <div class="drawer-backdrop" id="cart-backdrop"></div>
   <aside class="cart-drawer" id="cart-drawer">
     <div class="drawer-head">
@@ -69,12 +70,17 @@
     </div>
   </aside>
 
+  <!-- GCash Checkout Modal with QR Code -->
   <div class="modal" id="gcash-modal">
     <div class="modal-card">
       <div class="gcash-banner">
         <strong>GCash Express &amp; PayMongo Secure Checkout</strong>
         <div class="gcash-amount-display" id="gcash-payable-amount">₱0.00</div>
-        <small>Send to: 0938-018-2028 (Lumi Skin Glow Official) or pay via PayMongo redirect</small>
+        <div class="gcash-qr-wrap">
+          <img src="assets/images/gcash-qr.jpg" alt="Scan GCash QR Code to Pay Lumi Skin Glow" class="gcash-qr-img" id="gcash-qr-image">
+          <a href="assets/images/gcash-qr.jpg" download="Lumi-Skin-Glow-GCash-QR.jpg" class="qr-download-link" id="gcash-qr-download">⬇ Save GCash QR</a>
+        </div>
+        <small>Scan QR in GCash or send to: 0952-637-4549 (Lumi Skin Glow Gcash Official)</small>
       </div>
       <form id="gcash-checkout-form">
         <div class="form-group">
@@ -82,7 +88,7 @@
           <input type="text" id="chk-name" required>
         </div>
         <div class="form-group">
-          <label for="chk-email">Email Address</label>
+          <label for="chk-email">Email Address (for Receipt &amp; Tracking)</label>
           <input type="email" id="chk-email" required>
         </div>
         <div class="form-group">
@@ -105,6 +111,7 @@
     </div>
   </div>
 
+  <!-- Embedded AI Beauty Virtual Assistant -->
   <button class="ai-fab" id="ai-fab">✨ Ask Lumi AI</button>
   <div class="ai-window" id="ai-window">
     <div class="ai-header">
