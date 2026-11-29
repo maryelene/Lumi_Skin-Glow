@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store Manager | Lumi Skin Glow</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="admin">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Lumi <span>Skin Glow</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Back to Storefront</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <form id="admin-login-form" class="card-box" style="max-width:400px;margin:2rem auto;">
+        <h2 style="margin-bottom:0.75rem;">Store Manager Login</h2>
+        <div class="form-group">
+          <label for="admin-pin">Enter Admin PIN</label>
+          <input type="password" id="admin-pin" required placeholder="Default: 202688">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Access Google Drive DB</button>
+      </form>
+
+      <div id="admin-dashboard" style="display:none;">
+        <h1 style="margin-bottom:1.5rem;">Orders, Customer Care &amp; Inventory</h1>
+        <div class="grid-3">
+          <div>
+            <h3 style="margin-bottom:1rem;">GCash Orders</h3>
+            <div id="admin-orders-list"></div>
+          </div>
+          <div>
+            <h3 style="margin-bottom:1rem;">Customer Inquiries</h3>
+            <div id="admin-inquiries-list"></div>
+          </div>
+          <div>
+            <h3 style="margin-bottom:1rem;">Live Inventory Stock</h3>
+            <div class="card-box" id="admin-stock-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
