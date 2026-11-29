@@ -155,6 +155,10 @@ img {
   text-align: center;
 }
 
+.btn-gcash:hover {
+  background: #0066d1;
+}
+
 .btn-sm {
   padding: 0.35rem 0.85rem;
   font-size: 0.85rem;
