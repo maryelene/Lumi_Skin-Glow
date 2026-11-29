@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumi Skin Glow | Authentic Skincare &amp; Makeup Store Philippines</title>
+  <meta name="description" content="Shop authentic skincare and makeup at Lumi Skin Glow. Foundations, concealers, creamy blushes, lip tints, serums, toners, and cleansers with fast GCash checkout.">
+  <meta name="keywords" content="Lumi Skin Glow, skincare Philippines, makeup online store, lip tint, foundation, concealer, blush, serum, toner, GCash beauty store">
+  <meta property="og:title" content="Lumi Skin Glow | Radiance &amp; Everyday Beauty">
+  <meta property="og:description" content="Curated skincare regimens and long-wear makeup essentials with instant GCash checkout.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://lumi-skin-glow.vercel.app/">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Lumi Skin Glow",
+    "description": "Online beauty store offering authentic skincare and makeup essentials with GCash checkout.",
+    "currenciesAccepted": "PHP",
+    "paymentAccepted": "GCash"
+  }
+  </script>
+</head>
+<body data-page="home">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Lumi <span>Skin Glow</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn">Bag (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">100% Authentic Beauty • Instant GCash Checkout</span>
+        <h1>Unlock Your Natural Radiance with Lumi Skin Glow</h1>
+        <p>From skin-loving cleansers, toners, serums, and soothing moisturizers to breathable foundations, creamy blushes, and velvet lippies—curated for your daily glow.</p>
+        <div class="hero-cta">
+          <a href="products.html" class="btn btn-primary">Shop All Beauty</a>
+          <a href="about.html" class="btn btn-outline">Our Glow Philosophy</a>
+        </div>
+      </div>
+      <div class="hero-showcase">
+        <img src="assets/images/cica-rescue-set.jpg" alt="Luxe Organix Cica Rescue Skincare Regimen">
+        <img src="assets/images/foccallure-velvet-tint.jpg" alt="Focallure Velvet Matte Lip Tint">
+        <img src="assets/images/vice-blush-stick.jpg" alt="Vice Cosmetics Creamy Blush Stick">
+        <img src="assets/images/bareminerals-foundation.jpg" alt="bareMinerals BAREPRO Liquid Foundation">
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Bestselling Skincare &amp; Makeup</h2>
+        <p>Handpicked customer favorites synced live with our inventory.</p>
+      </div>
+      <div class="grid-4" id="featured-products-grid"></div>
+      <div class="text-center mt-3">
+        <a href="products.html" class="btn btn-outline">Explore Full 10-Piece Collection →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2>Customer Love &amp; Verified Reviews</h2>
+        <p>Real feedback from our Lumi Glow community.</p>
+      </div>
+      <div class="grid-3" id="reviews-grid"></div>
+
+      <div class="card-box review-form-box">
+        <h3 class="mb-2">Share Your Lumi Glow Review</h3>
+        <form id="review-form">
+          <div class="form-group">
+            <label for="rev-name">Your Name</label>
+            <input type="text" id="rev-name" required placeholder="e.g., Camille S.">
+          </div>
+          <div class="form-group">
+            <label for="rev-product">Product Purchased</label>
+            <select id="rev-product"></select>
+          </div>
+          <div class="form-group">
+            <label for="rev-rating">Rating</label>
+            <select id="rev-rating">
+              <option value="5">★★★★★ (5/5)</option>
+              <option value="4">★★★★☆ (4/5)</option>
+              <option value="3">★★★☆☆ (3/5)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rev-comment">Your Review</label>
+            <textarea id="rev-comment" rows="3" required placeholder="Tell us how it worked for your skin!"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Post Review</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="drawer-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="drawer-head">
+      <h3>Your Beauty Bag</h3>
+      <button id="close-cart-btn" class="qty-btn">✕</button>
+    </div>
+    <div class="drawer-items" id="cart-items-list"></div>
+    <div class="drawer-foot">
+      <div class="cart-total-row">
+        <span>Total Payable:</span>
+        <span id="cart-total-amount">₱0.00</span>
+      </div>
+      <button class="btn btn-gcash" id="open-gcash-modal-btn">Proceed to GCash Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="gcash-modal">
+    <div class="modal-card">
+      <div class="gcash-banner">
+        <strong>GCash Express &amp; PayMongo Secure Checkout</strong>
+        <div class="gcash-amount-display" id="gcash-payable-amount">₱0.00</div>
+        <small>Send to: 0917-555-8899 (Lumi Skin Glow Official) or pay via PayMongo redirect</small>
+      </div>
+      <form id="gcash-checkout-form">
+        <div class="form-group">
+          <label for="chk-name">Full Name</label>
+          <input type="text" id="chk-name" required>
+        </div>
+        <div class="form-group">
+          <label for="chk-email">Email Address (for Receipt &amp; Tracking)</label>
+          <input type="email" id="chk-email" required>
+        </div>
+        <div class="form-group">
+          <label for="chk-phone">GCash Mobile Number</label>
+          <input type="tel" id="chk-phone" required placeholder="09XXXXXXXXX">
+        </div>
+        <div class="form-group">
+          <label for="chk-address">Complete Delivery Address</label>
+          <textarea id="chk-address" rows="2" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="chk-ref">GCash Reference No. (Optional if using PayMongo Redirect)</label>
+          <input type="text" id="chk-ref" placeholder="13-digit GCash Ref #">
+        </div>
+        <div class="flex-gap">
+          <button type="button" class="btn btn-outline" id="close-gcash-modal">Cancel</button>
+          <button type="submit" class="btn btn-gcash">Confirm &amp; Pay via GCash</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <button class="ai-fab" id="ai-fab">✨ Ask Lumi AI</button>
+  <div class="ai-window" id="ai-window">
+    <div class="ai-header">
+      <span>Lumi Beauty Concierge AI</span>
+      <button id="ai-close" class="ai-close-btn">✕</button>
+    </div>
+    <div class="ai-messages" id="ai-messages">
+      <div class="ai-msg bot">Hi gorgeous! Ask me for a personalized skincare routine, lip tint &amp; blush pairings, or GCash payment help.</div>
+    </div>
+    <div class="ai-quick-chips">
+      <button class="ai-chip">Oily &amp; acne skin routine</button>
+      <button class="ai-chip">Best lip tint &amp; blush</button>
+      <button class="ai-chip">How to pay with GCash?</button>
+    </div>
+    <form class="ai-input-row" id="ai-form">
+      <input type="text" id="ai-input" placeholder="Ask about skincare or makeup...">
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Lumi Skin Glow</h4>
+        <p>Your trusted destination for authentic skincare and everyday cosmetics in the Philippines.</p>
+        <div class="social-pills">
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shop Makeup &amp; Skincare</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Customer Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Payments &amp; Support</h4>
+        <p>Official Payment: <strong>GCash (0917-555-8899)</strong></p>
+        <p>Email: hello@lumiskinglow.ph</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Lumi Skin Glow. All Rights Reserved.</div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
