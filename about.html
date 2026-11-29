@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Lumi Skin Glow</title>
+  <meta name="description" content="Learn about Lumi Skin Glow's mission to make authentic, dermatologist-loved skincare and flattering cosmetics accessible across the Philippines.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="about">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">Lumi <span>Skin Glow</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn">Bag (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Our Story &amp; Clean Glow Promise</h1>
+        <p>Bridging barrier-first skincare with effortless, humidity-proof makeup.</p>
+      </div>
+
+      <div class="grid-2 align-center">
+        <div class="card-box">
+          <h2 class="mb-1">Why Lumi Skin Glow?</h2>
+          <p class="mb-2">Founded in the Philippines, Lumi Skin Glow curates high-performing skincare —cleansers, soothing toners, concentrated Centella serums, and lightweight moisturizers—alongside skin-friendly foundations, concealers, creamy blushes, and lip tints.</p>
+          <p>Every item is sourced directly from authorized brand distributors and stored in climate-controlled facilities so you receive fresh, 100% authentic beauty essentials every time.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card-box">
+            <h3>100% Authentic</h3>
+            <p>Batch-verified stock from Focallure, Luxe Organix, Vice Cosmetics, bareMinerals, Sea Makeup, O.TWO.O, and Brilliant Skin.</p>
+          </div>
+          <div class="card-box">
+            <h3>Tropical-Tested</h3>
+            <p>Formulas selected to resist humidity, control excess sebum, and keep skin calm.</p>
+          </div>
+          <div class="card-box">
+            <h3>Seamless GCash</h3>
+            <p>Fast, cashless checkout with instant order confirmation and live dispatch tracking.</p>
+          </div>
+          <div class="card-box">
+            <h3>AI Beauty Guidance</h3>
+            <p>Built-in virtual beauty concierge to match your skin type with the right routine.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="drawer-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="drawer-head">
+      <h3>Your Beauty Bag</h3>
+      <button id="close-cart-btn" class="qty-btn">✕</button>
+    </div>
+    <div class="drawer-items" id="cart-items-list"></div>
+    <div class="drawer-foot">
+      <div class="cart-total-row">
+        <span>Total Payable:</span>
+        <span id="cart-total-amount">₱0.00</span>
+      </div>
+      <a href="products.html" class="btn btn-gcash">Go to Checkout</a>
+    </div>
+  </aside>
+
+  <button class="ai-fab" id="ai-fab">✨ Ask Lumi AI</button>
+  <div class="ai-window" id="ai-window">
+    <div class="ai-header">
+      <span>Lumi Beauty Concierge AI</span>
+      <button id="ai-close" class="ai-close-btn">✕</button>
+    </div>
+    <div class="ai-messages" id="ai-messages">
+      <div class="ai-msg bot">Ask me how to layer your cleanser, toner, serum, and moisturizer!</div>
+    </div>
+    <form class="ai-input-row" id="ai-form">
+      <input type="text" id="ai-input" placeholder="Ask a skincare question...">
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bottom">© 2026 Lumi Skin Glow. All Rights Reserved.</div>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
